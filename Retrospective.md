@@ -3,6 +3,7 @@
 Bueno Soy Damian Rodriguez Scrum Master del grupo 4 dejo un breve resumen de lo que fueron estas semanas.
 La comunicación nos costó un poco , porque estamos dispersados por todo el territorio argentino , algunos trabajamos en horario laboral habitual otros por la tarde y la noche. Desde que se anunció el trabajo integrador comenzamos a hablar un poco más , esto nos permitió poder realizar varias meet donde comenzamos a leer de qué se trataba el TP y cual de las tareas/puntos podíamos hacer cada uno , de esta forma dividimos las tareas , hicimos una última meet donde nos comentamos algunas dudas y opiniones , esto resultó que pudiéramos terminar el TP.
 En un principio estábamos completos pero terminamos siendo al final solo 7 de los 11 u 12.
+Adjunto el link del IdeaBoardz https://ideaboardz.com/for/Sprint%201%20Grupo4/4601097
 
 
 
